@@ -1,36 +1,26 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
+# The Diet Cascade
 
-## Getting Started
+Live: https://thedietcascade.com
 
-First, run the development server:
+A full-stack healthcare platform for a nutrition brand, migrated from a static site to Next.js (App Router) + Supabase (PostgreSQL, Auth, Storage).
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+## What it does
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+- **Public site** — GSAP/Lenis scroll animations, route-level SEO metadata, JSON-LD medical schema, and dynamic XML sitemaps.
+- **CMS** — full blog, recipe, and testimonial management backed by Supabase.
+- **Dietitian operations** — branded diet-plan PDFs and UPI QR-enabled invoices with partial-payment balance tracking (generated with @react-pdf/renderer), plus Web Push client-reminder crons.
+- **Client portal** — authenticated access to diet plans, Chart.js weight tracking, and transformation photo logs.
 
-You can start editing the page by modifying `app/page.js`. The page auto-updates as you edit the file.
+## Stack
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+Next.js (App Router) · React · Supabase (PostgreSQL, Auth, Storage) · Tailwind CSS · GSAP
 
-## Learn More
+Database schema lives in `supabase/migrations/`; the app is in `app/` with shared UI in `components/` and helpers in `utils/`.
 
-To learn more about Next.js, take a look at the following resources:
+## Running locally
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+npm install, then npm run dev. Requires a Supabase project — set the Supabase environment variables the app expects (see `utils/`) before starting the dev server, then open http://localhost:3000.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## Role
 
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Lead developer (freelance) — design, build, and deployment.
